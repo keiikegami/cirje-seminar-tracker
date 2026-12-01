@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "ws": "Empirical Micro WS",
-    "info": "Kosuke Uetake / 上武康亮, (Yale School of Management), Unintended Consequences of Public Procurement: Evidence from the WIC Program\" [, Paper, ]"
-  },
-  {
-    "date": "2026-12-01",
-    "ws": "Micro Theory WS",
-    "info": "Kenzo Imamura (The University of Tokyo),, ”Overlapping Reserves without a Common Priority: Theory and an Application to School Choice in Chile”(with Battal Doğan and M. Bumin Yenmez)"
-  },
-  {
     "date": "2026-12-08",
     "ws": "Micro Theory WS",
     "info": "Shigehiro Serizawa  (Osaka University of Economics),, “Toward an Understanding of Dominated Bidding in a Vickrey Auction Experiment”"
@@ -32,7 +22,7 @@
   {
     "date": "2026-12-22",
     "ws": "Micro Theory WS",
-    "info": "TBA"
+    "info": "Weijie Zhong (Stanford University),, “Bundling Complements”"
   },
   {
     "date": "2026-12-28",
@@ -53,6 +43,11 @@
     "date": "2027-02-15",
     "ws": "Empirical Micro WS",
     "info": "David Chan, (University of California, Berkeley), TBA"
+  },
+  {
+    "date": "2027-02-16",
+    "ws": "Micro Theory WS",
+    "info": "TBA"
   },
   {
     "date": "2027-03-08",
