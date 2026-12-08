@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "ws": "Micro Theory WS",
-    "info": "Shigehiro Serizawa  (Osaka University of Economics),, “Toward an Understanding of Dominated Bidding in a Vickrey Auction Experiment”"
-  },
-  {
     "date": "2026-12-15",
     "ws": "Micro Theory WS",
     "info": "Jiangtao Li (The Hong Kong University of Science and Technology),, ”Ascending Auctions: Rank Guarantees and Menu Design” (joint with Wei He and Weijie Zhong)"
@@ -22,7 +17,7 @@
   {
     "date": "2026-12-21",
     "ws": "Empirical Micro WS",
-    "info": "Nathaniel Baum-Snow, (University of Toronto), TBA"
+    "info": "Nathaniel Baum-Snow, (University of Toronto), Local Human Capital Spillovers\" [, Paper, ]"
   },
   {
     "date": "2026-12-22",
@@ -42,12 +37,17 @@
   {
     "date": "2027-01-19",
     "ws": "Micro Theory WS",
-    "info": "TBA"
+    "info": "Kai Hao (Yale University),, “Consistent Comparisons and Stochastic Optimization”"
   },
   {
     "date": "2027-02-15",
     "ws": "Empirical Micro WS",
     "info": "David Chan, (University of California, Berkeley), TBA"
+  },
+  {
+    "date": "2027-02-16",
+    "ws": "Micro Theory WS",
+    "info": "TBA"
   },
   {
     "date": "2027-03-08",
